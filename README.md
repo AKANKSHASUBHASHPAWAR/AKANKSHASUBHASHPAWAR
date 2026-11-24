@@ -56,6 +56,11 @@ I'm a 2026 Computer Science Engineering graduate passionate about data analytics
 - Includes resume analysis, ATS matching, cover letter generation, and interview coaching.
 - [Live Application](https://ai-resume-interview-coach-1013.streamlit.app/) | [GitHub Repository](https://github.com/AKANKSHASUBHASHPAWAR/AI-Resume-Interview-Coach)
 
+### 4. Customer Churn Analytics – Predictive Analytics
+- Developed using Python, Streamlit, Pandas, and Machine Learning.
+- Includes customer churn prediction, interactive visualizations, customer insights, and business analytics.
+- [Live Application](https://customer-churn-analytics-te10.streamlit.app/) | [GitHub Repository](https://github.com/AKANKSHASUBHASHPAWAR/Customer-Churn-Analytics)
+  
 ---
 
 ## 🎓 Education
