@@ -41,22 +41,28 @@ I'm a 2026 Computer Science Engineering graduate passionate about data analytics
 
 ## 🚀 Live Applications
 
-### 1. Car Engine Health Monitoring System
+### 1. Smart Business Manager
+- Developed using Python, Streamlit, PostgreSQL, and Supabase.
+- Includes inventory management, sales tracking, customer analytics, expense management, and profit analysis.
+- Features interactive dashboards, sales forecasting, and persistent cloud database storage.
+- [Live Application](https://smart-business-manager.streamlit.app/) | [GitHub Repository](https://github.com/AKANKSHASUBHASHPAWAR/smart-business-manager)
+
+### 2. Car Engine Health Monitoring System
 - Developed using Python, Flask, and Machine Learning.
 - Uses a Random Forest model to predict engine condition.
 - [Live Application](https://car-engine-health-1.onrender.com/) | [GitHub Repository](https://github.com/AKANKSHASUBHASHPAWAR/car-engine-health)
 
-### 2. Product Image Classifier
+### 3. Product Image Classifier
 - Built using Python, TensorFlow, CNN, and Streamlit.
 - Classifies product images into five product categories.
 - [Live Application](https://image-classifier-c5kulc7l5xj8etf6easyss.streamlit.app/) | [GitHub Repository](https://github.com/AKANKSHASUBHASHPAWAR/product-image-classifier)
 
-### 3. AI Resume Analyzer – CareerAI Pro
+### 4. AI Resume Analyzer – CareerAI Pro
 - Developed using Python, Streamlit, and Gemini API.
 - Includes resume analysis, ATS matching, cover letter generation, and interview coaching.
 - [Live Application](https://ai-resume-interview-coach-1013.streamlit.app/) | [GitHub Repository](https://github.com/AKANKSHASUBHASHPAWAR/AI-Resume-Interview-Coach)
 
-### 4. Customer Churn Analytics – Predictive Analytics
+### 5. Customer Churn Analytics – Predictive Analytics
 - Developed using Python, Streamlit, Pandas, and Machine Learning.
 - Includes customer churn prediction, interactive visualizations, customer insights, and business analytics.
 - [Live Application](https://customer-churn-analytics-te10.streamlit.app/) | [GitHub Repository](https://github.com/AKANKSHASUBHASHPAWAR/Customer-Churn-Analytics)
